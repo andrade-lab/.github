@@ -1,4 +1,4 @@
-<img width="368" src="images/lab-logo.png">
+<img width="368" src="../images/lab-logo.png">
 
 # About Us 
 
